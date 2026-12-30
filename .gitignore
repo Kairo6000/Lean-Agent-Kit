@@ -1,0 +1,6 @@
+# Common local secret files (merge with your project rules)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
